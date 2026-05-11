@@ -32,13 +32,6 @@ Features:
 ### Prerequisites
 
 **Node version 14.x**
-
-### Cloning the repository
-
-```shell
-git clone https://github.com/raahulvinod/airbnb-clone.git
-```
-
 ### Install packages
 
 ```shell
